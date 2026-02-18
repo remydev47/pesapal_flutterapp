@@ -1,0 +1,49 @@
+name: pesapal_demo
+description: Demo payment app mimicking Pesapal core flow
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # HTTP & API
+  dio: ^5.4.3+1
+  
+  # Secure storage
+  flutter_secure_storage: ^9.2.2
+  
+  # State management
+  flutter_riverpod: ^2.5.1
+  
+  # Navigation
+  go_router: ^14.1.4
+  
+  # WebView (for Pesapal hosted checkout)
+  flutter_inappwebview: ^5.8.0
+  
+  # PDF generation
+  pdf: ^3.11.0
+  printing: ^5.13.1
+  
+  # UUID generation (idempotency keys)
+  uuid: ^4.4.2
+  
+  # QR Code
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^5.2.3
+  
+  # Utilities
+  intl: ^0.19.0
+  connectivity_plus: ^6.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
